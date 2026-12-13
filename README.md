@@ -148,7 +148,7 @@ The SVG above is a deterministic precomputed playthrough (pre-baked SMIL, no JS,
 If any of this resonates — collaborations, audits, deep dives, fellowships — channel is open.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kuonirad-f3eee3?style=for-the-badge&labelColor=0d0d12&logo=github&logoColor=f3eee3)](https://github.com/Kuonirad)
-[![X](https://img.shields.io/badge/X-@kevinkull-9fd9e8?style=for-the-badge&labelColor=0d0d12&logo=x&logoColor=9fd9e8)](https://x.com/khemical)
+[![X](https://img.shields.io/badge/X-@kevinkull-9fd9e8?style=for-the-badge&labelColor=0d0d12&logo=x&logoColor=9fd9e8)](https://x.com/khemikull)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kevinkull--92-9fd9e8?style=for-the-badge&labelColor=0d0d12&logo=linkedin&logoColor=9fd9e8)](https://www.linkedin.com/in/kevinkull-92)
 [![Sponsor](https://img.shields.io/badge/Sponsor-e8c275?style=for-the-badge&labelColor=0d0d12&logo=githubsponsors&logoColor=e8c275)](https://github.com/sponsors/Kuonirad)
 
